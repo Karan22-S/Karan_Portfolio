@@ -1,5 +1,5 @@
 
-import react from '@vitejs/plugin-react';
+
 import ReactDOM from "react-dom/client"
 import Home from "./component/Home"
 import About from "./component/About"

@@ -4,7 +4,7 @@ import Astroimg from "../assets/Astrology.png"
 import protfolioimg from "../assets/protfolio.png"
 import gsap from 'gsap';
 import ScrollTrigger from "gsap/ScrollTrigger";
-import { useGSAP } from '@gsap/react';
+
 
 gsap.registerPlugin(ScrollTrigger);
 
